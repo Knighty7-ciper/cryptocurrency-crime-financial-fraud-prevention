@@ -1,6 +1,5 @@
 # Cryptocurrency Crime Comprehensive Infographics 2025
 
-*Author: MiniMax Agent*  
 *Date: October 2025*
 
 ## Executive Summary
