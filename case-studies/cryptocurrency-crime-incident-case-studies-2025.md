@@ -1,6 +1,5 @@
 # Cryptocurrency Crime Incident Case Studies 2025
-
-*Author: MiniMax Agent*  
+  
 *Date: October 2025*
 
 ## Executive Summary
